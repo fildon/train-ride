@@ -7,7 +7,7 @@
     "typescript"
   ],
   "license": "ISC",
-  "author": "Rupert Foggo McKay <maxfmckay@gmail.com> (https://fildon.me)",
+  "author": "Rupert Foggo McKay <maxfmckay@gmail.com> (https://rupertmckay.com)",
   "scripts": {
     "clean": "rm -rf dist",
     "build:js": "esbuild src/index.ts --bundle --minify --outfile=dist/index.js",
